@@ -1,0 +1,28 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Raw EuroSAT download (~2GB) — regenerate with train.py, don't commit
+data/eurosat/
+data/*.zip
+
+# Trained model checkpoints and run artifacts — large binaries, don't
+# commit by default. Use Git LFS, cloud storage, or the app's sidebar
+# uploader instead (see README).
+artifacts/*.pth
+artifacts/uploaded_checkpoint.pth
+
+# OS / editor cruft
+.DS_Store
+.idea/
+.vscode/
+*.log
